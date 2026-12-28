@@ -1,0 +1,36 @@
+{
+    "hub":  {
+                "versao":  "0.1.1",
+                "url":  "https://github.com/soumaingabriel-source/jogos/releases/download/hub-0.1.1/Hub.exe",
+                "sha256":  "F43D64650D415ED040ED845A2C9BAD4D80DB2E5126262A9D069FF77ACF9E944B",
+                "tamanho":  34304
+            },
+    "jogos":  [
+                  {
+                      "id":  "isotopo",
+                      "nome":  "Isótopo",
+                      "descricao":  "Sobrevivência numa cidadezinha do interior depois de um acidente nuclear.",
+                      "cor":  "#6F8F3A",
+                      "exe":  "Isotopo.exe",
+                      "versao":  "0.1.46",
+                      "url":  "https://github.com/soumaingabriel-source/jogos/releases/download/isotopo-0.1.46/isotopo-0.1.46.zip",
+                      "sha256":  "54092DAE8048B79C1ACB824E7FD30DE4606B55DAF755A06F53473CDFC798DA97",
+                      "tamanho":  108388581,
+                      "novidades":  "• Mudado: se a run direta acaba e ninguém voltou no ônibus (todos a pé ou mortos), ele se perde. As áreas continuam liberadas, mas é preciso consertar outro na rodovia para usar a garagem de novo.\n• Em grupo, basta um voltar nele. A chegada, as saídas a pé, o fim da run e a garagem avisam.\n• Save versão 24 (o servidor copia o save antes)."
+                  },
+                  {
+                      "id":  "exile",
+                      "nome":  "Exile",
+                      "descricao":  "FPS tático: um time ataca, o outro defende, e ninguém tem segunda vida.",
+                      "cor":  "#B4552D",
+                      "exe":  "Exile.exe",
+                      "versao":  "0.1.0",
+                      "url":  "https://github.com/soumaingabriel-source/jogos/releases/download/exile-0.1.0/exile-0.1.0.zip",
+                      "sha256":  "D0906FE72715E2A2EB01DCC3804C5BD36A74B57A07972360095C029D730D2A01",
+                      "tamanho":  44603539,
+                      "novidades":  "Primeira versão no hub."
+                  }
+              ],
+    "assinado":  "ew0KICAgICJodWIiOiAgew0KICAgICAgICAgICAgICAgICJ2ZXJzYW8iOiAgIjAuMS4xIiwNCiAgICAgICAgICAgICAgICAidXJsIjogICJodHRwczovL2dpdGh1Yi5jb20vc291bWFpbmdhYnJpZWwtc291cmNlL2pvZ29zL3JlbGVhc2VzL2Rvd25sb2FkL2h1Yi0wLjEuMS9IdWIuZXhlIiwNCiAgICAgICAgICAgICAgICAic2hhMjU2IjogICJGNDNENjQ2NTBENDE1RUQwNDBFRDg0NUEyQzlCQUQ0RDgwREIyRTUxMjYyNjJBOUQwNjlGRjc3QUNGOUU5NDRCIiwNCiAgICAgICAgICAgICAgICAidGFtYW5obyI6ICAzNDMwNA0KICAgICAgICAgICAgfSwNCiAgICAiam9nb3MiOiAgWw0KICAgICAgICAgICAgICAgICAgew0KICAgICAgICAgICAgICAgICAgICAgICJpZCI6ICAiaXNvdG9wbyIsDQogICAgICAgICAgICAgICAgICAgICAgIm5vbWUiOiAgIklzw7N0b3BvIiwNCiAgICAgICAgICAgICAgICAgICAgICAiZGVzY3JpY2FvIjogICJTb2JyZXZpdsOqbmNpYSBudW1hIGNpZGFkZXppbmhhIGRvIGludGVyaW9yIGRlcG9pcyBkZSB1bSBhY2lkZW50ZSBudWNsZWFyLiIsDQogICAgICAgICAgICAgICAgICAgICAgImNvciI6ICAiIzZGOEYzQSIsDQogICAgICAgICAgICAgICAgICAgICAgImV4ZSI6ICAiSXNvdG9wby5leGUiLA0KICAgICAgICAgICAgICAgICAgICAgICJ2ZXJzYW8iOiAgIjAuMS40NiIsDQogICAgICAgICAgICAgICAgICAgICAgInVybCI6ICAiaHR0cHM6Ly9naXRodWIuY29tL3NvdW1haW5nYWJyaWVsLXNvdXJjZS9qb2dvcy9yZWxlYXNlcy9kb3dubG9hZC9pc290b3BvLTAuMS40Ni9pc290b3BvLTAuMS40Ni56aXAiLA0KICAgICAgICAgICAgICAgICAgICAgICJzaGEyNTYiOiAgIjU0MDkyREFFODA0OEI3OUMxQUNCODI0RTdGRDMwREU0NjA2QjU1REFGNzU1QTA2RjUzNDczQ0RGQzc5OERBOTciLA0KICAgICAgICAgICAgICAgICAgICAgICJ0YW1hbmhvIjogIDEwODM4ODU4MSwNCiAgICAgICAgICAgICAgICAgICAgICAibm92aWRhZGVzIjogICLigKIgTXVkYWRvOiBzZSBhIHJ1biBkaXJldGEgYWNhYmEgZSBuaW5ndcOpbSB2b2x0b3Ugbm8gw7RuaWJ1cyAodG9kb3MgYSBww6kgb3UgbW9ydG9zKSwgZWxlIHNlIHBlcmRlLiBBcyDDoXJlYXMgY29udGludWFtIGxpYmVyYWRhcywgbWFzIMOpIHByZWNpc28gY29uc2VydGFyIG91dHJvIG5hIHJvZG92aWEgcGFyYSB1c2FyIGEgZ2FyYWdlbSBkZSBub3ZvLlxu4oCiIEVtIGdydXBvLCBiYXN0YSB1bSB2b2x0YXIgbmVsZS4gQSBjaGVnYWRhLCBhcyBzYcOtZGFzIGEgcMOpLCBvIGZpbSBkYSBydW4gZSBhIGdhcmFnZW0gYXZpc2FtLlxu4oCiIFNhdmUgdmVyc8OjbyAyNCAobyBzZXJ2aWRvciBjb3BpYSBvIHNhdmUgYW50ZXMpLiINCiAgICAgICAgICAgICAgICAgIH0sDQogICAgICAgICAgICAgICAgICB7DQogICAgICAgICAgICAgICAgICAgICAgImlkIjogICJleGlsZSIsDQogICAgICAgICAgICAgICAgICAgICAgIm5vbWUiOiAgIkV4aWxlIiwNCiAgICAgICAgICAgICAgICAgICAgICAiZGVzY3JpY2FvIjogICJGUFMgdMOhdGljbzogdW0gdGltZSBhdGFjYSwgbyBvdXRybyBkZWZlbmRlLCBlIG5pbmd1w6ltIHRlbSBzZWd1bmRhIHZpZGEuIiwNCiAgICAgICAgICAgICAgICAgICAgICAiY29yIjogICIjQjQ1NTJEIiwNCiAgICAgICAgICAgICAgICAgICAgICAiZXhlIjogICJFeGlsZS5leGUiLA0KICAgICAgICAgICAgICAgICAgICAgICJ2ZXJzYW8iOiAgIjAuMS4wIiwNCiAgICAgICAgICAgICAgICAgICAgICAidXJsIjogICJodHRwczovL2dpdGh1Yi5jb20vc291bWFpbmdhYnJpZWwtc291cmNlL2pvZ29zL3JlbGVhc2VzL2Rvd25sb2FkL2V4aWxlLTAuMS4wL2V4aWxlLTAuMS4wLnppcCIsDQogICAgICAgICAgICAgICAgICAgICAgInNoYTI1NiI6ICAiRDA5MDZGRTcyNzE1RTJBMkVCMDFEQ0MzODA0QzVCRDM2QTc0QjU3QTA3OTcyMzYwMDk1QzAyOUQ3MzBEMkEwMSIsDQogICAgICAgICAgICAgICAgICAgICAgInRhbWFuaG8iOiAgNDQ2MDM1MzksDQogICAgICAgICAgICAgICAgICAgICAgIm5vdmlkYWRlcyI6ICAiUHJpbWVpcmEgdmVyc8OjbyBubyBodWIuIg0KICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICBdLA0KICAgICJudW1lcm8iOiAgMTc5ODQ4MjM3Mg0KfQ==",
+    "assinatura":  "Xg02RFlaEbVxD6Rn+c1Dk0voZ/ahLKKZmmibH7u86ugOf3ss5mXYPVZDiztqaImMsypGaLkWdUlGWAZ8/++v+odlmy4cMt5v81UcgF9GYAt5dfgYW0pftgr3gk/6l4vfiKFsYz4Z/ffqWJpdd/ObaCy/rI/XM1g8fIL87KGG+ZAn53Q7+cUawVt0LMsBOzRov+EfXZBSOclAxnL+3fDHykFTPR77u2ksDmll3EJxwKNhF7zWwwZrI3JUyTCrJZjsMnPaYpo0ydTbXYQZl3ZgPrvxmJYPfYAGcafHATTO1jiqQyx+mX4fb19M7Ce0/Bz6ml0i5Jsn9Rg8MIRXOQ17PzTzpq4LLrJLS4CiEvv0wJ/yijF6tw3wDktAz2/VzScWFYxKgsWdZZ9G+uLCxLwjE152iINuR5Egu4Oq7loexH+wa5MThTQ020U9aMRnSLqh+pZCW1sGvWumnZ2/lC6voIsWYV7WDEmBFPohMMRyWe1jAdE2PM8KM+m061GdrO+I"
+}
